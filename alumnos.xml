@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<alumnos>
+    <alumno>
+        <nombre>Juan</nombre>
+        <nota>8.5</nota>
+    </alumno>
+    <alumno>
+        <nombre>Ana</nombre>
+        <nota>9.2</nota>
+    </alumno>
+    <alumno>
+        <nombre>Carlos</nombre>
+        <nota>6.8</nota>
+    </alumno>
+    <alumno>
+        <nombre>María</nombre>
+        <nota>7.4</nota>
+    </alumno>
+    <alumno>
+        <nombre>Ana</nombre>
+        <nota>8.8</nota>
+    </alumno>
+</alumnos>

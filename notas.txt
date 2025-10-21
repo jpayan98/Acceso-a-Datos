@@ -1,0 +1,5 @@
+Juan 8.5
+Ana 9.2
+Carlos 6.8
+María 7.4
+Ana 8.8
